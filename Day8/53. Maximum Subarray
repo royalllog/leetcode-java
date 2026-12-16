@@ -9,3 +9,4 @@ class Solution {
         return maxsum;
     }
 }
+#keep 2 variables one to check for the max uptil now , and one to check if uptil now we get a max or not
