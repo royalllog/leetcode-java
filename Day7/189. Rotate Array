@@ -18,3 +18,7 @@ class Solution {
         }
     }
 }
+
+#take last k elements in a temp array
+#shift the remaining elements front
+#add the elements from temp to last k spaces
